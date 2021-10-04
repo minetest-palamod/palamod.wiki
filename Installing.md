@@ -1,14 +1,22 @@
 This mod works on PC/Mac/Linux/Android
 
 # PC/Mac/Linux
-To install this mod, you must first install:
-* `git` [https://git-scm.com/](https://git-scm.com/)
-* `minetest` [https://www.minetest.net/](https://www.minetest.net/)
-* `MineClone2` [https://git.minetest.land/](https://git.minetest.land/)
+
+To install this mod, you must first install [Minetest](https://www.minetest.net/) and [MineClone2](https://git.minetest.land/):
 
 Follow the official installation guide for your system on the officials websites.
 
-Using git, clone this repo into your mods folder.
+For installing this modpack, you have two options:
+
+Clone this repository in your mod folder using [git](https://git-scm.com/) and checkout the latest release if you don't want to test newest beta features.
+
+```sh
+git clone https://github.com/minetest-palamod/palamod
+# Optional
+git checkout last-tag
+```
+
+You can also download the modpack as a zip archive.
 
 # Android
 
