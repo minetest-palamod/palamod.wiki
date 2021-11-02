@@ -13,7 +13,7 @@ Clone this repository in your mod folder using [git](https://git-scm.com/) and c
 ```sh
 git clone https://github.com/minetest-palamod/palamod
 # Optional
-git checkout last-tag
+git checkout vX.X
 ```
 
 You can also download the modpack as a zip archive.
